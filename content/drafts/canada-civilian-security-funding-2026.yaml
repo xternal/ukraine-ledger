@@ -1,0 +1,51 @@
+format: openpromises/1
+id: canada-civilian-security-funding-2026
+headline:
+  en: C$8.32m to protect Ukrainian civilians from wartime threats
+actor_id: canada-government
+made_on: "2026-12-03"
+venue: statement
+venue_label:
+  en: "Global Affairs Canada backgrounder, OSCE Ministerial Council, Lugano"
+area: humanitarian
+status: promised
+responsible:
+  actor_id: canada-government
+origin: llm_intake
+sources:
+  - title: "Backgrounder: Canadian funding to strengthen Ukraine’s security and protect civilians (Global Affairs Canada, 3 December 2026)"
+    url: "https://www.canada.ca/en/global-affairs/news/2026/12/backgrounder-canadian-funding-to-strengthen-ukraines-security-and-protect-civilians.html"
+  - title: "Minister Anand announces new funding to strengthen Ukraine’s security and protect civilians (Global Affairs Canada, 3 December 2026)"
+    url: "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-announces-new-funding-to-strengthen-ukraines-security-and-protect-civilians.html"
+versions:
+  - version: 1
+    text: Canada is providing $8.32 million for three projects to strengthen Ukraine’s security and protect civilians affected by Russia’s war of aggression.
+    recorded_on: "2026-12-06"
+    source_url: "https://www.canada.ca/en/global-affairs/news/2026/12/backgrounder-canadian-funding-to-strengthen-ukraines-security-and-protect-civilians.html"
+    parameters:
+      who:
+        en: "Ukraine: three projects run through the OSCE (chemical threats, C$1.82m), Geneva Call (protecting civilians, C$2.5m) and the EU Advisory Mission (the National Guard, C$4m)"
+      cost:
+        range: [0.0048, 0.0054, 0.0059]
+        quality: sourced
+        by:
+          kind: official
+          name: Government of Canada
+        note:
+          en: "C$8.32m as worded, at the ECB rate of 1.5439 Canadian dollars to the euro on 3 December 2026: €5.4m. Low–high is an editorial ±10% because the backgrounder gives one figure."
+        sources:
+          - title: "Backgrounder: Canadian funding to strengthen Ukraine’s security and protect civilians"
+            url: "https://www.canada.ca/en/global-affairs/news/2026/12/backgrounder-canadian-funding-to-strengthen-ukraines-security-and-protect-civilians.html"
+          - title: ECB euro reference rate, CAD, 2026-12-03
+            url: "https://data-api.ecb.europa.eu/service/data/EXR/D.CAD.EUR.SP00.A?startPeriod=2026-12-03&endPeriod=2026-12-03&format=csvdata"
+      when:
+        en: "2026 to 2028: the projects run 2026–2028, 2026–2027 and 2026–2028"
+      deadline: null
+events:
+  - date: "2026-12-03"
+    type: promised
+    text:
+      en: Global Affairs Canada announces C$8.32m for three projects to protect civilians and strengthen Ukraine’s security
+replies: []
+corrections: []
+reviews: []
