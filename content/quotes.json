@@ -1,4 +1,10 @@
 {
+  "008e2cfb41c7c97c02fc2e2054fd7547ec1aed9f2b34f9e55d3549fae31d8e80|https://www.canada.ca/en/global-affairs/news/2026/12/ministers-anand-and-mcguinty-and-ukraines-minister-of-foreign-affairs-sybiha-and-minister-of-defence-khmara-meet-for-the-first-canada-ukraine-22-st.html": {
+    "match": "exact",
+    "url": "https://www.canada.ca/en/global-affairs/news/2026/12/ministers-anand-and-mcguinty-and-ukraines-minister-of-foreign-affairs-sybiha-and-minister-of-defence-khmara-meet-for-the-first-canada-ukraine-22-st.html",
+    "checked_on": "2026-12-06",
+    "sha256": "b247cb4c6b20bfda70a562b7c9aa2cec3b1b763945f6bead24d485372d1ec027"
+  },
   "04e9456181eeac676589bcbe41dad5bbf88003eabb13fdf06ff479bacf4b0a04|https://www.tribuneindia.com/news/world/ahead-of-alaska-summit-jd-vance-says-us-is-done-with-funding-ukraine-war-business/amp": {
     "match": "exact",
     "url": "https://www.tribuneindia.com/news/world/ahead-of-alaska-summit-jd-vance-says-us-is-done-with-funding-ukraine-war-business/amp",
@@ -154,6 +160,12 @@
     "url": "https://www.international.gc.ca/world-monde/issues_development-enjeux_developpement/response_conflict-reponse_conflits/crisis-crises/agreement-ukraine-accord.aspx?lang=eng",
     "checked_on": "2026-10-20",
     "sha256": "6810380b84c646274defccf2dcd170e99f91917e0e0952118e937a332ed159b2"
+  },
+  "9dac5bff519f0fdae50ee280cc793c67696f562d1290b2ea40bd7cf401355826|https://www.canada.ca/en/global-affairs/news/2026/12/backgrounder-canadian-funding-to-strengthen-ukraines-security-and-protect-civilians.html": {
+    "match": "exact",
+    "url": "https://www.canada.ca/en/global-affairs/news/2026/12/backgrounder-canadian-funding-to-strengthen-ukraines-security-and-protect-civilians.html",
+    "checked_on": "2026-12-06",
+    "sha256": "5bb85cfd402ffa7b863420f3fbc593fce7deae5adf643ebd32127752e1456089"
   },
   "a34bb60e1160a81cfac10f4170f1ac66b9555d42190fe76846282d8a3013bb8d|https://eur-lex.europa.eu/eli/dec_impl/2024/2760/oj": {
     "match": "exact",
