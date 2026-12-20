@@ -1,0 +1,44 @@
+format: openpromises/1
+id: france-freyja-antimissile-2027
+headline:
+  en: Ukraine’s Freyja anti-missile system finished in 2027
+actor_id: france-government
+made_on: "2026-12-16"
+venue: press_conference
+venue_label:
+  en: "Joint statement by the President of the Republic and President Zelensky after the meeting of the anti-ballistic coalition, Élysée, Paris"
+area: weapons
+status: promised
+status_note:
+  en: >-
+    The coalition, co-chaired by France and Ukraine since 13 July 2026, is meant to help Ukraine design and produce a
+    European missile-defence system. Its project office opened in Denmark on 17 December 2026. The quote is France’s
+    President speaking for the coalition; the other members have no card of their own for it.
+responsible:
+  actor_id: france-government
+origin: llm_intake
+sources:
+  - title: "Réunion de la coalition antibalistique (Élysée, 16 December 2026)"
+    url: "https://www.elysee.fr/emmanuel-macron/2026/12/16/reunion-de-la-coalition-antibalistique"
+versions:
+  - version: 1
+    text: "Nous sommes maintenant dans la phase d'accélération de l'intégration industrielle qui doit donner lieu aux premiers tests au début de l'année 2027 pour pouvoir le plus rapidement possible aboutir à la finalisation du projet Freyja en 2027."
+    lang: fr
+    translations:
+      en: We are now in the phase of speeding up industrial integration, which is to lead to the first tests at the start of 2027 so that Project Freyja can be finished as quickly as possible in 2027.
+    recorded_on: "2026-12-20"
+    source_url: "https://www.elysee.fr/emmanuel-macron/2026/12/16/reunion-de-la-coalition-antibalistique"
+    parameters:
+      who:
+        en: Ukraine, through the anti-ballistic coalition’s Project Freyja (interceptor missiles, radars and command centres)
+      when:
+        en: First tests at the start of 2027; the project finished in 2027
+      deadline: "2027-12-31"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: France’s President says the anti-ballistic coalition’s Project Freyja is to be tested early in 2027 and finished in 2027
+replies: []
+corrections: []
+reviews: []

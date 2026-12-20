@@ -17,6 +17,12 @@
     "checked_on": "2026-10-20",
     "sha256": "d06b0ba90be4b1d06de151dca7e330d3bfda62e7d2f6399a2620a0550e51947b"
   },
+  "0a34f7b8479be60fb0b104fb668c45cfea4b514691276ba46f24b76ac15e41a1|https://www.elysee.fr/emmanuel-macron/2026/12/16/reunion-de-la-coalition-antibalistique": {
+    "match": "exact",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/12/16/reunion-de-la-coalition-antibalistique",
+    "checked_on": "2026-12-20",
+    "sha256": "8301f7ec1268cf219f3ef3d97ec2fc12da0c54fa95ffe03bd11f5ea35a301ebc"
+  },
   "129fc23d02145cb0bac5f86ed7dfc1ce4269a8ecf22f022cf3abca9cbd29af66|https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/10/23/statement-from-president-joe-biden-on-historic-decision-to-leverage-russian-sovereign-assets-to-support-ukraine/": {
     "match": "exact",
     "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/10/23/statement-from-president-joe-biden-on-historic-decision-to-leverage-russian-sovereign-assets-to-support-ukraine/",
@@ -155,6 +161,12 @@
     "checked_on": "2026-10-20",
     "sha256": "6810380b84c646274defccf2dcd170e99f91917e0e0952118e937a332ed159b2"
   },
+  "99353ef92512043786232e24feba67f582a4ad960b5d788069a8e990cd761ab9|https://www.fmn.dk/da/nyheder/2026/danmark-styrker-ukraines-luftforsvar-i-kampen-mod-russiske-jetdrevne-droner/": {
+    "match": "exact",
+    "url": "https://www.fmn.dk/da/nyheder/2026/danmark-styrker-ukraines-luftforsvar-i-kampen-mod-russiske-jetdrevne-droner/",
+    "checked_on": "2026-12-20",
+    "sha256": "2a9af419b6534b6b77eef0572a0b8e54e1451bafc87824e4f7175b66726a4db7"
+  },
   "a34bb60e1160a81cfac10f4170f1ac66b9555d42190fe76846282d8a3013bb8d|https://eur-lex.europa.eu/eli/dec_impl/2024/2760/oj": {
     "match": "exact",
     "url": "https://eur-lex.europa.eu/eli/dec_impl/2024/2760/oj",
@@ -209,6 +221,12 @@
     "checked_on": "2026-11-22",
     "sha256": "0350cb773be86c2440fc41fc14005ef067c1c6677f402db1c5d20ee33e9ee5ff"
   },
+  "c38877f0f2ee175413e9d7f4f64ff8c0a9cb43130e194deade79d876e61977ef|https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883": {
+    "match": "exact",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
+    "checked_on": "2026-12-20",
+    "sha256": "edd8eec81a46e6760b60f31a38b0ae4a33f55a862159fd17505a7d859dc2dd76"
+  },
   "c8eb6868ca70f518b11cfb14e3ca30accc860412f3c02e7f8c3c0597122a5145|https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2487": {
     "match": "exact",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2487",
@@ -232,6 +250,12 @@
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2425",
     "checked_on": "2026-11-15",
     "sha256": "a4c2e5fb08e4a9a283e91ce5ca41160873344a8cfcc03b2c9172a9914214a743"
+  },
+  "dec5b1487e6553dab0dd261d1564f5573408bb9742fbbc9b6eee475e809df787|https://www.canada.ca/en/department-finance/news/2026/12/g7-finance-ministers-final-meeting-of-the-year-takes-aim-at-global-imbalances-economic-impacts-of-middle-east-conflict-and-reaffirms-unwavering-sup.html": {
+    "match": "exact",
+    "url": "https://www.canada.ca/en/department-finance/news/2026/12/g7-finance-ministers-final-meeting-of-the-year-takes-aim-at-global-imbalances-economic-impacts-of-middle-east-conflict-and-reaffirms-unwavering-sup.html",
+    "checked_on": "2026-12-20",
+    "sha256": "306098bf5890ab8ea8d108eaa2eeecb6c7453dd5d27f6fa0fb62447c648bba64"
   },
   "e24db98757eb6ec74d54f4a44d0ad7965cdb3075e913f5c42283f9397bbc6065|https://www.gov.pl/attachment/75d2e925-db41-4810-89fd-d6302ec53908": {
     "match": "exact",

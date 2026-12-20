@@ -1,0 +1,43 @@
+format: openpromises/1
+id: eu-ukraine-remaining-clusters-2026
+headline:
+  en: Ukraine’s remaining EU accession clusters opened by end-2026
+actor_id: european-union
+made_on: "2026-12-16"
+venue: summit
+venue_label:
+  en: "European Council, Brussels, as reported in the European Commission’s “EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine” (AC/26/2883)"
+area: membership
+status: promised
+status_note:
+  en: >-
+    The words are the Commission’s summary of what EU leaders agreed at the European Council that opened on
+    16 December 2026; the European Council’s own conclusions on consilium.europa.eu could not be read on
+    20 December 2026. France’s President said on 16 December that France supports opening the last two clusters.
+responsible:
+  actor_id: european-union
+origin: llm_intake
+sources:
+  - title: "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine (European Commission, AC/26/2883, 18 December 2026)"
+    url: "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
+  - title: "Réunion de la coalition antibalistique (Élysée, 16 December 2026)"
+    url: "https://www.elysee.fr/emmanuel-macron/2026/12/16/reunion-de-la-coalition-antibalistique"
+versions:
+  - version: 1
+    text: Leaders agreed to open the remaining negotiating clusters before the end of the year.
+    recorded_on: "2026-12-20"
+    source_url: "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
+    parameters:
+      who:
+        en: Ukraine’s EU accession negotiations
+      when:
+        en: Before the end of 2026
+      deadline: "2026-12-31"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: EU leaders at the European Council agree to open Ukraine’s remaining accession negotiating clusters before the end of the year
+replies: []
+corrections: []
+reviews: []
