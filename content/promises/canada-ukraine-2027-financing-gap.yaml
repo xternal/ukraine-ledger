@@ -44,6 +44,7 @@ versions:
       when:
         en: "Over five years, for Ukraine’s 2027 financing needs"
       deadline: null
+    quote_checked_on: "2026-12-21"
 events:
   - date: "2026-12-17"
     type: promised
@@ -51,4 +52,12 @@ events:
       en: At a G7 Finance Ministers’ meeting, Canada’s finance minister commits C$891.4m over five years to help close Ukraine’s 2027 financing gap
 replies: []
 corrections: []
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-21"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026

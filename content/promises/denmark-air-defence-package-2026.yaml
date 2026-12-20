@@ -44,6 +44,7 @@ versions:
       when:
         en: Not stated
       deadline: null
+    quote_checked_on: "2026-12-21"
 events:
   - date: "2026-12-15"
     type: promised
@@ -51,4 +52,12 @@ events:
       en: The Danish government consults Parliament’s Foreign Policy Committee on a military support package of about DKK 4.9bn for Ukraine
 replies: []
 corrections: []
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-21"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026

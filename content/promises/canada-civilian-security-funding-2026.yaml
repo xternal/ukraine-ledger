@@ -41,6 +41,7 @@ versions:
       when:
         en: "2026 to 2028: the projects run 2026–2028, 2026–2027 and 2026–2028"
       deadline: null
+    quote_checked_on: "2026-12-21"
 events:
   - date: "2026-12-03"
     type: promised
@@ -48,4 +49,12 @@ events:
       en: Global Affairs Canada announces C$8.32m for three projects to protect civilians and strengthen Ukraine’s security
 replies: []
 corrections: []
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-21"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026

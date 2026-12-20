@@ -8,7 +8,7 @@ venue: statement
 venue_label:
   en: Joint statement by the Presidents of the European Commission and the European Council after their meeting with President Zelenskyy, European Political Community summit, Dublin
 area: sanctions
-status: promised
+status: delivered
 responsible:
   actor_id: european-union
 origin: llm_intake
@@ -28,11 +28,25 @@ versions:
       when:
         en: In parallel with the European Council of 26–27 November 2026
       deadline: "2026-11-27"
+    quote_checked_on: "2026-12-21"
 events:
   - date: "2026-11-12"
     type: promised
     text:
       en: The Presidents of the Commission and the European Council say the Commission will present a 22nd sanctions package alongside the European Council of 26–27 November
+  - date: "2026-11-23"
+    type: delivered
+    text:
+      en: The Commission presents the 22nd package of sanctions against Russia, four days before the deadline; the Council adopts it on 17 December 2026
+    evidence_url: "https://web.archive.org/web/20261220221006/https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en"
 replies: []
 corrections: []
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-21"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026
