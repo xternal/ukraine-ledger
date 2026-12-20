@@ -34,6 +34,7 @@ versions:
       when:
         en: First tests at the start of 2027; the project finished in 2027
       deadline: "2027-12-31"
+    quote_checked_on: "2026-12-21"
 events:
   - date: "2026-12-16"
     type: promised
@@ -41,4 +42,12 @@ events:
       en: France’s President says the anti-ballistic coalition’s Project Freyja is to be tested early in 2027 and finished in 2027
 replies: []
 corrections: []
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-21"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026

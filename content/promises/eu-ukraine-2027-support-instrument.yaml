@@ -43,6 +43,7 @@ versions:
       deadline: "2027-12-31"
       funded_by:
         en: EU borrowing on the capital markets, guaranteed by the EU budget headroom
+    quote_checked_on: "2026-12-21"
 events:
   - date: "2026-11-18"
     type: promised
@@ -50,4 +51,12 @@ events:
       en: The Commission proposes an Instrument for Coordinated Support to Ukraine, a loan of up to €45bn for 2027, to the European Parliament and the Council
 replies: []
 corrections: []
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-21"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026

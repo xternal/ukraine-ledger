@@ -48,6 +48,7 @@ versions:
       when:
         en: This winter (2026–27)
       deadline: null
+    quote_checked_on: "2026-12-21"
 events:
   - date: "2026-10-28"
     type: promised
@@ -55,4 +56,12 @@ events:
       en: The Treasury announces a £10bn package for Ukraine in the Budget, including £500m more for air defences this winter
 replies: []
 corrections: []
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-21"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026
