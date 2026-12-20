@@ -1,0 +1,54 @@
+format: openpromises/1
+id: denmark-air-defence-package-2026
+headline:
+  en: DKK 4.9bn Danish package for Ukraine’s air defence
+actor_id: denmark-government
+made_on: "2026-12-15"
+venue: statement
+venue_label:
+  en: "Ministry of Defence news item “Danmark styrker Ukraines luftforsvar i kampen mod russiske jetdrevne droner”"
+area: weapons
+status: promised
+status_note:
+  en: "“kr. kr.” is as written on the Ministry’s page. The government consulted Parliament’s Foreign Policy Committee on the package; the page gives no delivery date."
+responsible:
+  actor_id: denmark-government
+origin: llm_intake
+sources:
+  - title: "Danmark styrker Ukraines luftforsvar i kampen mod russiske jetdrevne droner (Forsvarsministeriet, 15 December 2026)"
+    url: "https://www.fmn.dk/da/nyheder/2026/danmark-styrker-ukraines-luftforsvar-i-kampen-mod-russiske-jetdrevne-droner/"
+versions:
+  - version: 1
+    text: Ukraines luftforsvar er under stort pres, og blandt andet derfor har regeringen i dag rådført sig med Det Udenrigspolitiske Nævn om en militær støttepakke på ca. 4,9 mia. kr. kr. til Ukraine.
+    lang: da
+    translations:
+      en: Ukraine’s air defence is under great pressure, and partly for that reason the government today consulted the Foreign Policy Committee on a military support package of about DKK 4.9 billion for Ukraine.
+    recorded_on: "2026-12-20"
+    source_url: "https://www.fmn.dk/da/nyheder/2026/danmark-styrker-ukraines-luftforsvar-i-kampen-mod-russiske-jetdrevne-droner/"
+    parameters:
+      who:
+        en: "Ukraine’s armed forces: air defence against jet-powered drones, Ukrainian-made drones and surveillance, training facilities in Ukraine, and satellite communications"
+      cost:
+        range: [0.59, 0.66, 0.72]
+        quality: approx
+        by:
+          kind: official
+          name: Government of Denmark
+        note:
+          en: "About DKK 4.9bn as worded, at the ECB rate of 7.4758 kroner to the euro on 15 December 2026: €0.66bn. Low–high is an editorial ±10% because the page gives one approximate figure."
+        sources:
+          - title: Danmark styrker Ukraines luftforsvar i kampen mod russiske jetdrevne droner
+            url: "https://www.fmn.dk/da/nyheder/2026/danmark-styrker-ukraines-luftforsvar-i-kampen-mod-russiske-jetdrevne-droner/"
+          - title: ECB euro reference rate, DKK, 2026-12-15
+            url: "https://data-api.ecb.europa.eu/service/data/EXR/D.DKK.EUR.SP00.A?startPeriod=2026-12-15&endPeriod=2026-12-15&format=csvdata"
+      when:
+        en: Not stated
+      deadline: null
+events:
+  - date: "2026-12-15"
+    type: promised
+    text:
+      en: The Danish government consults Parliament’s Foreign Policy Committee on a military support package of about DKK 4.9bn for Ukraine
+replies: []
+corrections: []
+reviews: []
