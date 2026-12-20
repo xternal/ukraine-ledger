@@ -1,0 +1,36 @@
+format: openpromises/1
+id: canada-ukraine-100-year-partnership-2026
+headline:
+  en: Canada–Ukraine 100-Year Partnership talks concluded by end-2026
+actor_id: canada-government
+made_on: "2026-12-01"
+venue: statement
+venue_label:
+  en: "Global Affairs Canada readout of the first Canada–Ukraine 2+2 Strategic Dialogue, Brussels"
+area: security_guarantees
+status: promised
+responsible:
+  actor_id: canada-government
+origin: llm_intake
+sources:
+  - title: "Ministers Anand and McGuinty and Ukraine’s Minister of Foreign Affairs Sybiha and Minister of Defence Khmara meet for the first Canada-Ukraine 2+2 Strategic Dialogue (Global Affairs Canada, 1 December 2026)"
+    url: "https://www.canada.ca/en/global-affairs/news/2026/12/ministers-anand-and-mcguinty-and-ukraines-minister-of-foreign-affairs-sybiha-and-minister-of-defence-khmara-meet-for-the-first-canada-ukraine-22-st.html"
+versions:
+  - version: 1
+    text: To that end, the ministers agreed to conclude negotiations by the end of the year.
+    recorded_on: "2026-12-06"
+    source_url: "https://www.canada.ca/en/global-affairs/news/2026/12/ministers-anand-and-mcguinty-and-ukraines-minister-of-foreign-affairs-sybiha-and-minister-of-defence-khmara-meet-for-the-first-canada-ukraine-22-st.html"
+    parameters:
+      who:
+        en: "Canada and Ukraine: negotiations on a Canada-Ukraine 100-Year Partnership Agreement, following the Canada-Ukraine Declaration of a 100-Year Partnership Agreement"
+      when:
+        en: By the end of 2026
+      deadline: "2026-12-31"
+events:
+  - date: "2026-12-01"
+    type: promised
+    text:
+      en: Canada’s and Ukraine’s foreign and defence ministers agree to conclude negotiations on a 100-Year Partnership Agreement by the end of the year
+replies: []
+corrections: []
+reviews: []
