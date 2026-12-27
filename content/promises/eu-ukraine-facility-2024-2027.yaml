@@ -10,13 +10,15 @@ venue_label:
 area: money_and_deals
 status: delivering
 status_note:
-  en: The Commission had paid €29.5bn under Pillar I (pre-financing, bridge financing and seven regular payments) before an eighth payment of €2.9bn on 2 October 2026, which included €800m from the Ukraine Support Loan. Of the €50bn, up to €33bn is loans and up to €17bn non-repayable support, much of which pays for guarantees and interest subsidies rather than grants.
+  en: The Commission had paid €29.5bn under Pillar I (pre-financing, bridge financing and seven regular payments) before an eighth payment of €2.9bn on 2 October 2026, which included €800m from the Ukraine Support Loan. A tenth payment of €2.9bn followed on 17 December 2026, €2.2bn of it from the loan. The Commission puts support under the Ukraine Plan at just over €43bn in all, of which more than €8bn comes from the loan and some from member states' own contributions, so that total is not all from the Facility's €50bn. Of the €50bn, up to €33bn is loans and up to €17bn non-repayable support, much of which pays for guarantees and interest subsidies rather than grants.
 responsible:
   actor_id: european-union
 origin: manual
 sources:
   - title: "European Commission: the Ukraine Facility"
     url: "https://enlargement.ec.europa.eu/funding-technical-assistance/ukraine-facility_en"
+  - title: "European Commission, 17 December 2026: tenth payment under the Ukraine Facility (IP/26/2860)"
+    url: "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2860"
 versions:
   - version: 1
     text: The sum of the resources made available pursuant to paragraphs 1 and 2 shall not exceed EUR 50 000 000 000 for the period 2024 to 2027.
