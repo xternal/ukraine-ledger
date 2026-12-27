@@ -10,13 +10,15 @@ venue_label:
 area: money_and_deals
 status: delivering
 status_note:
-  en: "€19.8bn had been paid by 14 October 2026: €3.2bn of macro-financial assistance, €15.8bn for defence procurement and €800m through the Ukraine Facility. The loan is enhanced cooperation of 24 member states; Czechia, Hungary and Slovakia are not part of it."
+  en: "More than €44.7bn had been paid by 22 December 2026, out of €45bn planned for 2026: €28.3bn for defence, €8.35bn of macro-financial assistance and about €8.1bn through the Ukraine Facility. The Commission says the shortfall of €256m is due to steps under the Ukraine Plan not yet fulfilled. The loan is enhanced cooperation of 24 member states; Czechia, Hungary and Slovakia are not part of it."
 responsible:
   actor_id: european-union
 origin: manual
 sources:
   - title: "European Commission: EU financial support to Ukraine"
     url: "https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-assistance-ukraine/eu-financial-support-ukraine_en"
+  - title: "European Commission, 22 December 2026: nearly €10 billion paid under the Ukraine Support Loan (IP/26/2898)"
+    url: "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2898"
 versions:
   - version: 1
     text: The European Council agrees to provide a loan to Ukraine of EUR 90 billion for the years 2026-2027 based on EU borrowing on the capital markets backed by the EU budget headroom.
